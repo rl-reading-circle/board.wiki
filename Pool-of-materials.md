@@ -6,4 +6,4 @@ Please add here materials for RL that you find interesting and intend to present
 
 ### Practice
 
-https://gym.openai.com/
+* https://gym.openai.com/
