@@ -1,8 +1,8 @@
-## Pool of materials on RL
+# Pool of materials on RL
 
 Please add here materials for RL that you find interesting and intend to present during reading circle.
 
-### Theory
+## Theory
 
 * [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book.html)
 
@@ -27,6 +27,12 @@ Subdivision into pieces:
 17. Eligibility Trace (2) pp. 303-318 (can skip 12.6, 12.9)
 18. Policy Gradient Methods pp. 321-337
 
-### Practice
+## Practice
 
 * https://gym.openai.com/
+
+* Q Learning Tutorial:
+https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
+
+* Super Mario Tutorial
+https://pytorch.org/tutorials/intermediate/mario_rl_tutorial.html#lets-play
