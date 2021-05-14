@@ -8,7 +8,7 @@ Please add here materials for RL that you find interesting and intend to present
 
 Subdivision into pieces: 
 1. Intro pp. 13-22
-# chapter of bandit can be skipped because problem setting is different in only this chapter. 
+(chapter of bandit can be skipped because problem setting is different in only this chapter) 
 2. Finite Markov Decision Process (1) pp. 47-57
 3. Finite Markov Decision Process (2) pp. 58-69
 4. Dynamic Programming pp. 73-89
