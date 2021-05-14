@@ -36,3 +36,5 @@ https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
 
 * Super Mario Tutorial
 https://pytorch.org/tutorials/intermediate/mario_rl_tutorial.html#lets-play
+
+* Installation of Super Mario
