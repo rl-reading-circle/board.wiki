@@ -38,3 +38,4 @@ https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
 https://pytorch.org/tutorials/intermediate/mario_rl_tutorial.html#lets-play
 
 * Installation of Super Mario
+https://pypi.org/project/gym-super-mario-bros/
