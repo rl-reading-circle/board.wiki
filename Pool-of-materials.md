@@ -31,7 +31,7 @@ Subdivision into pieces:
 
 * https://gym.openai.com/
 
-* Q Learning Tutorial:
+* Q Learning Tutorial
 https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
 
 * Super Mario Tutorial
